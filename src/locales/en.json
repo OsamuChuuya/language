@@ -1,0 +1,10 @@
+{
+  "title": "Work that we produce for our clients",
+  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard.",
+  "button": "Get more details",
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "portfolio": "Portfolio"
+  }
+}

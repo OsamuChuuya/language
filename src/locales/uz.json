@@ -1,0 +1,10 @@
+{
+  "title": "Mijozlarimiz uchun qilayotgan ishlarimiz",
+  "description": "Lorem Ipsum bu chop etish sanoatida qo'llaniladigan matn namunasi.",
+  "button": "Batafsil ma’lumot",
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "portfolio": "Portfolio"
+  }
+}
